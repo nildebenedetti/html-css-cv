@@ -1,0 +1,307 @@
+/* ==========================================================================
+   Nilde Benedetti CV - Premium Modern 2026 Style Sheet
+   ========================================================================== */
+
+:root {
+    --bg-primary: #f8fafc;
+    --bg-card: #ffffff;
+    --text-main: #0f172a;
+    --text-muted: #475569;
+    --text-light: #64748b;
+    --accent: #334155;
+    --accent-light: #f1f5f9;
+    --border-color: #e2e8f0;
+    --radius-sm: 6px;
+    --radius-md: 12px;
+    --radius-round: 50%;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+@page {
+    size: A4;
+    margin: 18mm 16mm;
+    background-color: var(--bg-primary);
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: var(--text-main);
+    background-color: var(--bg-primary);
+    line-height: 1.6;
+    font-size: 10pt;
+    -webkit-font-smoothing: antialiased;
+}
+
+.cv-container {
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+/* Header Grid via Table for flawless Print/WeasyPrint rendering without Flex/Grid limitations */
+.header-layout {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 35px;
+}
+
+.header-left {
+    vertical-align: middle;
+    width: 100px;
+}
+
+.header-right {
+    vertical-align: middle;
+    padding-left: 24px;
+}
+
+.avatar-wrapper {
+    width: 90px;
+    height: 90px;
+    background: linear-gradient(135deg, #e2e8f0, #cbd5e1);
+    border-radius: var(--radius-round);
+    border: 2px solid var(--bg-card);
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+    position: relative;
+    overflow: hidden;
+}
+
+.avatar-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.avatar-placeholder-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 8pt;
+    font-weight: 600;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+h1 {
+    font-size: 24pt;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    color: var(--text-main);
+    line-height: 1.1;
+    margin-bottom: 6px;
+}
+
+.subtitle {
+    font-size: 11.5pt;
+    font-weight: 500;
+    color: var(--text-muted);
+    letter-spacing: 0.2px;
+    margin-bottom: 8px;
+}
+
+.contact-bar {
+    font-size: 8.5pt;
+    color: var(--text-light);
+    font-weight: 400;
+}
+
+.contact-bar span {
+    display: inline-block;
+    margin-right: 12px;
+}
+
+/* Main content two-column distribution table */
+.main-layout {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.col-main {
+    vertical-align: top;
+    width: 68%;
+    padding-right: 28px;
+}
+
+.col-sidebar {
+    vertical-align: top;
+    width: 32%;
+    padding-left: 24px;
+    border-left: 1px solid var(--border-color);
+}
+
+/* Sections */
+.section-title {
+    font-size: 11pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--text-main);
+    margin-bottom: 16px;
+    margin-top: 28px;
+    position: relative;
+    page-break-after: avoid;
+}
+
+.section-title:first-of-type {
+    margin-top: 0;
+}
+
+.section-title::after {
+    content: '';
+    display: block;
+    width: 24px;
+    height: 2px;
+    background-color: var(--text-main);
+    margin-top: 6px;
+}
+
+.summary-card {
+    background-color: var(--bg-card);
+    padding: 16px;
+    border-radius: var(--radius-md);
+    box-shadow: 0 4px 10px rgba(15, 23, 42, 0.02);
+    border: 1px solid var(--border-color);
+    margin-bottom: 20px;
+}
+
+.summary-text {
+    font-size: 9.5pt;
+    color: var(--text-muted);
+    text-align: justify;
+    line-height: 1.6;
+}
+
+/* Experience Block structure */
+.timeline-item {
+    margin-bottom: 22px;
+    position: relative;
+}
+
+.role-header {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 6px;
+}
+
+.role-title {
+    font-size: 11pt;
+    font-weight: 700;
+    color: var(--text-main);
+    vertical-align: top;
+}
+
+.role-date {
+    font-size: 8.5pt;
+    font-weight: 500;
+    color: var(--text-light);
+    text-align: right;
+    vertical-align: top;
+    white-space: nowrap;
+    padding-left: 10px;
+}
+
+.company-tag {
+    font-size: 9pt;
+    font-weight: 600;
+    color: var(--text-muted);
+    margin-bottom: 8px;
+}
+
+ul {
+    list-style-type: none;
+}
+
+li {
+    font-size: 9.5pt;
+    color: var(--text-muted);
+    position: relative;
+    padding-left: 14px;
+    margin-bottom: 5px;
+    text-align: justify;
+}
+
+li::before {
+    content: "•";
+    color: var(--text-light);
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+
+/* Sidebar Blocks */
+.sidebar-block {
+    margin-bottom: 24px;
+}
+
+.skill-tag-container {
+    margin-top: 8px;
+}
+
+.skill-group-label {
+    font-size: 9pt;
+    font-weight: 700;
+    color: var(--text-main);
+    margin-bottom: 4px;
+    margin-top: 10px;
+    display: block;
+}
+
+.skill-list-text {
+    font-size: 9pt;
+    color: var(--text-muted);
+    line-height: 1.5;
+    background-color: var(--bg-card);
+    padding: 10px;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border-color);
+}
+
+.language-row {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 8px;
+}
+
+.language-name {
+    font-size: 9.5pt;
+    font-weight: 600;
+    color: var(--text-muted);
+    padding-bottom: 4px;
+}
+
+.language-level {
+    font-size: 8.5pt;
+    color: var(--text-light);
+    text-align: right;
+    padding-bottom: 4px;
+}
+
+.cert-item {
+    font-size: 9.5pt;
+    color: var(--text-muted);
+    background-color: var(--bg-card);
+    padding: 10px;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border-color);
+}
+
+/* Version separation and legal text */
+.version-divider {
+    page-break-before: always;
+    margin-top: 40px;
+}
+
+.gdpr-text {
+    font-size: 7.5pt;
+    color: var(--text-light);
+    line-height: 1.4;
+    margin-top: 30px;
+    opacity: 0.8;
+}
